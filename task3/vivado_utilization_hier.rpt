@@ -1,0 +1,29 @@
+Copyright 1986-2021 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2021.1 (win64) Build 3247384 Thu Jun 10 19:36:33 MDT 2021
+| Date         : Mon Mar 23 13:21:36 2026
+| Host         : AMINUTE running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -file vivado_utilization_hier.rpt
+| Design       : vivado_dnn_top
+| Device       : xczu49drffvf1760-2
+| Design State : Synthesized
+------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++--------------------+--------+------------+------------+---------+------+-----+--------+--------+------+------------+
+|      Instance      | Module | Total LUTs | Logic LUTs | LUTRAMs | SRLs | FFs | RAMB36 | RAMB18 | URAM | DSP Blocks |
++--------------------+--------+------------+------------+---------+------+-----+--------+--------+------+------------+
+| vivado_dnn_top     |  (top) |        400 |        400 |       0 |    0 | 361 |      0 |      0 |    0 |         10 |
+|   (vivado_dnn_top) |  (top) |          0 |          0 |       0 |    0 |   0 |      0 |      0 |    0 |          0 |
+|   u_dnn            |    dnn |        400 |        400 |       0 |    0 | 361 |      0 |      0 |    0 |         10 |
++--------------------+--------+------------+------------+---------+------+-----+--------+--------+------+------------+
+
+

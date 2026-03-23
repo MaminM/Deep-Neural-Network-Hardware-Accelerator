@@ -1,0 +1,311 @@
+#-----------------------------------------------------------
+# Vivado v2021.1 (64-bit)
+# SW Build 3247384 on Thu Jun 10 19:36:33 MDT 2021
+# IP Build 3246043 on Fri Jun 11 00:30:35 MDT 2021
+# Start of session at: Mon Mar 23 13:21:01 2026
+# Process ID: 512
+# Current directory: C:/Users/mamin/GitHub/Deep-Neural-Network-Hardware-Accelerator
+# Command line: vivado.exe -mode batch -source task3/run_vivado_util.tcl
+# Log file: C:/Users/mamin/GitHub/Deep-Neural-Network-Hardware-Accelerator/vivado.log
+# Journal file: C:/Users/mamin/GitHub/Deep-Neural-Network-Hardware-Accelerator\vivado.jou
+#-----------------------------------------------------------
+source task3/run_vivado_util.tcl
+# set SCRIPT_DIR [file dirname [file normalize [info script]]]
+# cd $SCRIPT_DIR
+# read_verilog -sv dnn.sv
+# read_verilog -sv vivado_dnn_top.sv
+# set TARGET_PART xczu49dr-ffvf1760-2-e
+# synth_design -top vivado_dnn_top -part $TARGET_PART
+Command: synth_design -top vivado_dnn_top -part xczu49dr-ffvf1760-2-e
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xczu49dr'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xczu49dr'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 1940
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 1159.734 ; gain = 0.000
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'vivado_dnn_top' [C:/Users/mamin/GitHub/Deep-Neural-Network-Hardware-Accelerator/task3/vivado_dnn_top.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'dnn' [C:/Users/mamin/GitHub/Deep-Neural-Network-Hardware-Accelerator/task3/dnn.sv:1]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/mamin/GitHub/Deep-Neural-Network-Hardware-Accelerator/task3/dnn.sv:38]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/mamin/GitHub/Deep-Neural-Network-Hardware-Accelerator/task3/dnn.sv:67]
+INFO: [Synth 8-6155] done synthesizing module 'dnn' (1#1) [C:/Users/mamin/GitHub/Deep-Neural-Network-Hardware-Accelerator/task3/dnn.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'vivado_dnn_top' (2#1) [C:/Users/mamin/GitHub/Deep-Neural-Network-Hardware-Accelerator/task3/vivado_dnn_top.sv:1]
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:02 ; elapsed = 00:00:04 . Memory (MB): peak = 1159.734 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 1159.734 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xczu49dr-ffvf1760-2-e
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 1159.734 ; gain = 0.000
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xczu49dr-ffvf1760-2-e
+WARNING: [Synth 8-327] inferring latch for variable 'nextstate_reg' [C:/Users/mamin/GitHub/Deep-Neural-Network-Hardware-Accelerator/task3/dnn.sv:92]
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 1159.734 ; gain = 0.000
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   64 Bit       Adders := 1     
+	   2 Input   32 Bit       Adders := 2     
++---Registers : 
+	               64 Bit    Registers := 3     
+	               32 Bit    Registers := 7     
++---Multipliers : 
+	              64x64  Multipliers := 1     
++---Muxes : 
+	   2 Input   64 Bit        Muxes := 1     
+	   7 Input   64 Bit        Muxes := 1     
+	   2 Input   32 Bit        Muxes := 5     
+	   7 Input   32 Bit        Muxes := 2     
+	  11 Input   32 Bit        Muxes := 1     
+	   2 Input    5 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 3     
+	   2 Input    3 Bit        Muxes := 3     
+	  11 Input    3 Bit        Muxes := 2     
+	   2 Input    1 Bit        Muxes := 10    
+	  11 Input    1 Bit        Muxes := 4     
+	   8 Input    1 Bit        Muxes := 6     
+	  16 Input    1 Bit        Muxes := 2     
+	   7 Input    1 Bit        Muxes := 3     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 4272 (col length:192)
+BRAMs: 2160 (col length: RAMB18 192 RAMB36 96)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+DSP Report: Generating DSP u_dnn/sum2, operation Mode is: A*B.
+DSP Report: operator u_dnn/sum2 is absorbed into DSP u_dnn/sum2.
+DSP Report: operator u_dnn/sum2 is absorbed into DSP u_dnn/sum2.
+DSP Report: Generating DSP u_dnn/sum2, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator u_dnn/sum2 is absorbed into DSP u_dnn/sum2.
+DSP Report: operator u_dnn/sum2 is absorbed into DSP u_dnn/sum2.
+DSP Report: Generating DSP u_dnn/sum2, operation Mode is: PCIN+A*B.
+DSP Report: operator u_dnn/sum2 is absorbed into DSP u_dnn/sum2.
+DSP Report: operator u_dnn/sum2 is absorbed into DSP u_dnn/sum2.
+DSP Report: Generating DSP u_dnn/sum2, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator u_dnn/sum2 is absorbed into DSP u_dnn/sum2.
+DSP Report: operator u_dnn/sum2 is absorbed into DSP u_dnn/sum2.
+DSP Report: Generating DSP u_dnn/sum2, operation Mode is: A*B.
+DSP Report: operator u_dnn/sum2 is absorbed into DSP u_dnn/sum2.
+DSP Report: operator u_dnn/sum2 is absorbed into DSP u_dnn/sum2.
+DSP Report: Generating DSP u_dnn/sum2, operation Mode is: PCIN+A*B.
+DSP Report: operator u_dnn/sum2 is absorbed into DSP u_dnn/sum2.
+DSP Report: operator u_dnn/sum2 is absorbed into DSP u_dnn/sum2.
+DSP Report: Generating DSP u_dnn/sum2, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator u_dnn/sum2 is absorbed into DSP u_dnn/sum2.
+DSP Report: operator u_dnn/sum2 is absorbed into DSP u_dnn/sum2.
+DSP Report: Generating DSP u_dnn/sum2, operation Mode is: PCIN+A*B.
+DSP Report: operator u_dnn/sum2 is absorbed into DSP u_dnn/sum2.
+DSP Report: operator u_dnn/sum2 is absorbed into DSP u_dnn/sum2.
+DSP Report: Generating DSP u_dnn/sum2, operation Mode is: A*B.
+DSP Report: operator u_dnn/sum2 is absorbed into DSP u_dnn/sum2.
+DSP Report: operator u_dnn/sum2 is absorbed into DSP u_dnn/sum2.
+DSP Report: Generating DSP u_dnn/sum2, operation Mode is: PCIN+A*B.
+DSP Report: operator u_dnn/sum2 is absorbed into DSP u_dnn/sum2.
+DSP Report: operator u_dnn/sum2 is absorbed into DSP u_dnn/sum2.
+DSP Report: Generating DSP u_dnn/sum2, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator u_dnn/sum2 is absorbed into DSP u_dnn/sum2.
+DSP Report: operator u_dnn/sum2 is absorbed into DSP u_dnn/sum2.
+DSP Report: Generating DSP u_dnn/sum2, operation Mode is: PCIN+A*B.
+DSP Report: operator u_dnn/sum2 is absorbed into DSP u_dnn/sum2.
+DSP Report: operator u_dnn/sum2 is absorbed into DSP u_dnn/sum2.
+DSP Report: Generating DSP u_dnn/sum2, operation Mode is: A*B.
+DSP Report: operator u_dnn/sum2 is absorbed into DSP u_dnn/sum2.
+DSP Report: operator u_dnn/sum2 is absorbed into DSP u_dnn/sum2.
+DSP Report: Generating DSP u_dnn/sum2, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator u_dnn/sum2 is absorbed into DSP u_dnn/sum2.
+DSP Report: operator u_dnn/sum2 is absorbed into DSP u_dnn/sum2.
+DSP Report: Generating DSP u_dnn/sum2, operation Mode is: PCIN+A*B.
+DSP Report: operator u_dnn/sum2 is absorbed into DSP u_dnn/sum2.
+DSP Report: operator u_dnn/sum2 is absorbed into DSP u_dnn/sum2.
+DSP Report: Generating DSP u_dnn/sum2, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: operator u_dnn/sum2 is absorbed into DSP u_dnn/sum2.
+DSP Report: operator u_dnn/sum2 is absorbed into DSP u_dnn/sum2.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:09 ; elapsed = 00:00:27 . Memory (MB): peak = 1562.227 ; gain = 402.492
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+DSP: Preliminary Mapping Report (see note below)
++---------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name    | DSP Mapping    | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++---------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|vivado_dnn_top | A*B            | 18     | 13     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|vivado_dnn_top | (PCIN>>17)+A*B | 18     | 13     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|vivado_dnn_top | PCIN+A*B       | 18     | 13     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|vivado_dnn_top | (PCIN>>17)+A*B | 13     | 13     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|vivado_dnn_top | A*B            | 18     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|vivado_dnn_top | PCIN+A*B       | 18     | 13     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|vivado_dnn_top | (PCIN>>17)+A*B | 18     | 13     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|vivado_dnn_top | PCIN+A*B       | 18     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|vivado_dnn_top | A*B            | 18     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|vivado_dnn_top | PCIN+A*B       | 18     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|vivado_dnn_top | (PCIN>>17)+A*B | 18     | 13     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|vivado_dnn_top | PCIN+A*B       | 18     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|vivado_dnn_top | A*B            | 18     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|vivado_dnn_top | (PCIN>>17)+A*B | 18     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|vivado_dnn_top | PCIN+A*B       | 18     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|vivado_dnn_top | (PCIN>>17)+A*B | 18     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++---------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:09 ; elapsed = 00:00:27 . Memory (MB): peak = 1562.227 ; gain = 402.492
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:09 ; elapsed = 00:00:27 . Memory (MB): peak = 1562.227 ; gain = 402.492
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:10 ; elapsed = 00:00:29 . Memory (MB): peak = 1562.227 ; gain = 402.492
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:10 ; elapsed = 00:00:29 . Memory (MB): peak = 1562.227 ; gain = 402.492
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:10 ; elapsed = 00:00:29 . Memory (MB): peak = 1562.227 ; gain = 402.492
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:10 ; elapsed = 00:00:29 . Memory (MB): peak = 1562.227 ; gain = 402.492
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:10 ; elapsed = 00:00:29 . Memory (MB): peak = 1562.227 ; gain = 402.492
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:10 ; elapsed = 00:00:29 . Memory (MB): peak = 1562.227 ; gain = 402.492
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+--------+------+
+|      |Cell    |Count |
++------+--------+------+
+|1     |BUFG    |     1|
+|2     |CARRY8  |    26|
+|3     |DSP48E2 |    10|
+|4     |LUT1    |     2|
+|5     |LUT2    |   174|
+|6     |LUT3    |    13|
+|7     |LUT4    |   104|
+|8     |LUT5    |    76|
+|9     |LUT6    |    86|
+|10    |FDCE    |   325|
+|11    |FDRE    |    32|
+|12    |LD      |     4|
+|13    |IBUF    |    73|
+|14    |OBUF    |    99|
++------+--------+------+
+
+Report Instance Areas: 
++------+---------+-------+------+
+|      |Instance |Module |Cells |
++------+---------+-------+------+
+|1     |top      |       |  1025|
+|2     |  u_dnn  |dnn    |   852|
++------+---------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:10 ; elapsed = 00:00:29 . Memory (MB): peak = 1562.227 ; gain = 402.492
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:10 ; elapsed = 00:00:29 . Memory (MB): peak = 1562.227 ; gain = 402.492
+Synthesis Optimization Complete : Time (s): cpu = 00:00:10 ; elapsed = 00:00:29 . Memory (MB): peak = 1562.227 ; gain = 402.492
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.008 . Memory (MB): peak = 1573.969 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 114 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1677.848 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 88 instances were transformed.
+  BUFG => BUFGCE: 1 instance 
+  DSP48E2 => DSP48E2 (DSP_ALU, DSP_A_B_DATA, DSP_C_DATA, DSP_MULTIPLIER, DSP_M_DATA, DSP_OUTPUT, DSP_PREADD, DSP_PREADD_DATA): 10 instances
+  IBUF => IBUF (IBUFCTRL, INBUF): 73 instances
+  LD => LDCE: 4 instances
+
+Synth Design complete, checksum: 33c2a47a
+INFO: [Common 17-83] Releasing license: Synthesis
+19 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:13 ; elapsed = 00:00:32 . Memory (MB): peak = 1677.848 ; gain = 518.113
+# report_utilization -hierarchical -file vivado_utilization_hier.rpt
+# report_utilization -file vivado_utilization.rpt
+# report_timing_summary -file vivado_timing_summary.rpt
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2, Temperature grade: E, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+report_timing_summary: Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 3455.348 ; gain = 1777.500
+# write_checkpoint -force vivado_dnn_synth.dcp
+INFO: [Common 17-1381] The checkpoint 'C:/Users/mamin/GitHub/Deep-Neural-Network-Hardware-Accelerator/task3/vivado_dnn_synth.dcp' has been generated.
+INFO: [Common 17-206] Exiting Vivado at Mon Mar 23 13:21:59 2026...

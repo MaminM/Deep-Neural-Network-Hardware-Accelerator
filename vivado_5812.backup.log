@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2021.1 (64-bit)
+# SW Build 3247384 on Thu Jun 10 19:36:33 MDT 2021
+# IP Build 3246043 on Fri Jun 11 00:30:35 MDT 2021
+# Start of session at: Mon Mar 23 13:18:37 2026
+# Process ID: 5812
+# Current directory: C:/Users/mamin/GitHub/Deep-Neural-Network-Hardware-Accelerator
+# Command line: vivado.exe -mode batch -source
+# Log file: C:/Users/mamin/GitHub/Deep-Neural-Network-Hardware-Accelerator/vivado.log
+# Journal file: C:/Users/mamin/GitHub/Deep-Neural-Network-Hardware-Accelerator\vivado.jou
+#-----------------------------------------------------------
+INFO: [Common 17-206] Exiting Vivado at Mon Mar 23 13:18:51 2026...
