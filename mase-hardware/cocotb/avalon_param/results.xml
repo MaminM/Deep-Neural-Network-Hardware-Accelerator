@@ -1,0 +1,6 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1774289641" />
+    <testcase name="test_avalon_param_source_random_waits_and_backpressure" classname="test_avalon_param_source" file="/Users/harun/Documents/Imperial/year4/ADL/project/mase-hardware/cocotb/avalon_param/test_avalon_param_source.py" lineno="8" time="0.001664876937866211" sim_time_ns="240.0" ratio_time="144154.7987970786" />
+  </testsuite>
+</testsuites>

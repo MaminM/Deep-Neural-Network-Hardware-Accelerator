@@ -1,0 +1,4 @@
+Running: xsim.dir/matrix_bank_behav/xsimk.exe -simmode gui -wdb matrix_bank_behav.wdb -simrunnum 0 -socket 60464
+Design successfully loaded
+Design Loading Memory Usage: 27688 KB (Peak: 27688 KB)
+Design Loading CPU Usage: 46 ms
